@@ -12,4 +12,4 @@ if a/x==b/y and a/x==c/z and b/y==c/z:
 	print("Parallel")
 print("Dot product = ", (a*x)+(b*y)+(c*z))
 
-print("A new line")
+print("A new line come home vienna waits for you")
